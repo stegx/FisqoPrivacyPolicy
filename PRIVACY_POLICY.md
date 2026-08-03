@@ -6,8 +6,8 @@ FISQO est une application de gestion financière de ménage. Cette politique dé
 données personnelles sont collectées, pourquoi, comment elles sont protégées, et quels
 droits tu peux exercer.
 
-*(À compléter : nom légal de l'exploitant de l'application et coordonnées de contact —
-courriel ou adresse — requis par la Loi 25 et le RGPD.)*
+Francis Grégoire, 
+*fisqo.app@gmail.com*
 
 ## 2. Données collectées
 
@@ -20,13 +20,10 @@ courriel ou adresse — requis par la Loi 25 et le RGPD.)*
 | Dépenses et budgets personnels | Suivi de tes finances individuelles | Toi seul·e, jamais les autres membres |
 | Devise préférée | Affichage des montants | Toi seul·e |
 
-Aucune donnée financière n'est utilisée à des fins publicitaires ni vendue à des tiers.
-
 ## 3. Où les données sont hébergées
 
-Les données sont hébergées sur **Google Firebase / Cloud Firestore**. Google agit comme
-sous-traitant de données. *(Précise ici la région Firestore configurée pour ton projet —
-par exemple `northamerica-northeast1` — si tu veux documenter la résidence des données.)*
+Les données sont hébergées sur **Google Firebase / Cloud Firestore** `northamerica-northeast1`. Google agit comme
+sous-traitant de données.
 
 ## 4. Sécurité
 
@@ -60,7 +57,7 @@ un effacement immédiat et définitif des données listées à la section 5.
 ## 7. Contact
 
 Pour toute question relative à cette politique ou pour exercer un droit non couvert par
-l'application (ex. demande formelle d'accès), écris à *(courriel de contact à ajouter)*.
+l'application (ex. demande formelle d'accès), écris à *fisqo.app@gmail.com*.
 
 ## 8. Modifications
 
