@@ -1,14 +1,5 @@
 # Politique de confidentialité — FISQO
 
-*Dernière mise à jour : 2 août 2026*
-
-> ⚠️ **Ce document doit être hébergé publiquement** (une URL accessible sans connexion,
-> par exemple via Firebase Hosting ou GitHub Pages) avant toute publication sur le
-> Play Store — Google exige un lien vers la politique de confidentialité dans la fiche
-> de l'application. Une fois hébergé, mets à jour la constante
-> `URL_POLITIQUE_CONFIDENTIALITE` dans
-> `app/src/main/java/com/fisqo/app/ui/parametres/ParametresScreen.kt` avec l'URL réelle.
-
 ## 1. Qui sommes-nous
 
 FISQO est une application de gestion financière de ménage. Cette politique décrit quelles
