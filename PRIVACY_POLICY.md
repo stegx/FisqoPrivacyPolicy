@@ -1,5 +1,7 @@
 # Politique de confidentialité — FISQO
 
+Dernière Mise-à-jour le 03-08-2026
+
 ## 1. Qui sommes-nous
 
 FISQO est une application de gestion financière de ménage. Cette politique décrit quelles
